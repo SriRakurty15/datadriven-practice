@@ -2,7 +2,7 @@
 
 *Two ways to watch the database. Each has a cost.*
 
-[Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/two_ways_to_catch_a_change)
+[Pipeline Architecture · Easy · on DataDriven](https://datadriven.io/problems/two_ways_to_catch_a_change)
 
 ## How it went
 
