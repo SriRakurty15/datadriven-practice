@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/clever_snow_5067), committ
 | [Top Product Categories](./practice/sql/top-product-categories) | SQL | Easy | 2026-11-24 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-11-24 |
 | [Two Ways to Catch a Change](./practice/pipeline_architecture/two-ways-to-catch-a-change) | Pipeline Architecture | Easy | 2026-11-19 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-11-18 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-18 |
 
 <!-- datadriven:index:end -->
 
