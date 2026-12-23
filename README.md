@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/clever_snow_5067), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-11-25 |
+| [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-11-25 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-11-24 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-24 |
 | [The Front Window](./practice/sql/the-front-window) | SQL | Easy | 2026-11-24 |
