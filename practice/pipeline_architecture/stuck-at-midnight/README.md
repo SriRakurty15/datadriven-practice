@@ -1,8 +1,8 @@
-# Two Ways to Catch a Change
+# Stuck at Midnight
 
-*The log or the trigger. Each has a cost.*
+*The fraud team is watching yesterday*
 
-[Pipeline Architecture · Easy · on DataDriven](https://datadriven.io/problems/two_ways_to_catch_a_change)
+[Pipeline Architecture · Easy · on DataDriven](https://datadriven.io/problems/stuck_at_midnight)
 
 ## How it went
 
